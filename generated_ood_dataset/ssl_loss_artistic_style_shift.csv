@@ -1,0 +1,7 @@
+root,n_batches,mean_loss,std_loss,min_loss,max_loss,transformation,severity
+C:\Users\alexa\OneDrive\Bureaublad\Fundamental\ood_control_dataset_project\generated_ood_dataset\clean,15,1.3927834033966064,0.15915051102638245,1.1923408508300781,1.8352328538894653,artistic_style_shift,0
+C:\Users\alexa\OneDrive\Bureaublad\Fundamental\ood_control_dataset_project\generated_ood_dataset\artistic_style_shift\severity_1,15,1.3897143602371216,0.16083939373493195,1.1894272565841675,1.8257989883422852,artistic_style_shift,1
+C:\Users\alexa\OneDrive\Bureaublad\Fundamental\ood_control_dataset_project\generated_ood_dataset\artistic_style_shift\severity_2,15,1.403611421585083,0.1597559005022049,1.1903619766235352,1.8217298984527588,artistic_style_shift,2
+C:\Users\alexa\OneDrive\Bureaublad\Fundamental\ood_control_dataset_project\generated_ood_dataset\artistic_style_shift\severity_3,15,1.4764912128448486,0.15978416800498962,1.237464189529419,1.8293455839157104,artistic_style_shift,3
+C:\Users\alexa\OneDrive\Bureaublad\Fundamental\ood_control_dataset_project\generated_ood_dataset\artistic_style_shift\severity_4,15,1.625080943107605,0.16907846927642822,1.3732202053070068,1.9721442461013794,artistic_style_shift,4
+C:\Users\alexa\OneDrive\Bureaublad\Fundamental\ood_control_dataset_project\generated_ood_dataset\artistic_style_shift\severity_5,15,1.9969532489776611,0.188703253865242,1.6936331987380981,2.375002145767212,artistic_style_shift,5

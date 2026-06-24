@@ -1,0 +1,1273 @@
+{
+  "seed": 123,
+  "n_source_images": 250,
+  "clean_root": "C:\\Users\\alexa\\Data\\train",
+  "output_root": "C:\\Users\\alexa\\OneDrive\\Bureaublad\\Fundamental\\ood_control_dataset_project\\generated_ood_dataset",
+  "transformations": [
+    "artistic_style_shift",
+    "background_removal",
+    "grayscale_shift",
+    "outline_shift"
+  ],
+  "severities": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "save_clean": true,
+  "only_imagenet_r_classes": true,
+  "manifest": [
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02948072\\n02948072_3605.JPEG",
+      "wnid": "n02948072",
+      "filename": "n02948072_3605.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01494475\\n01494475_11516.JPEG",
+      "wnid": "n01494475",
+      "filename": "n01494475_11516.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02980441\\n02980441_3480.JPEG",
+      "wnid": "n02980441",
+      "filename": "n02980441_3480.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n12267677\\n12267677_26909.JPEG",
+      "wnid": "n12267677",
+      "filename": "n12267677_26909.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02097298\\n02097298_5092.JPEG",
+      "wnid": "n02097298",
+      "filename": "n02097298_5092.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02226429\\n02226429_8061.JPEG",
+      "wnid": "n02226429",
+      "filename": "n02226429_8061.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07718472\\n07718472_26477.JPEG",
+      "wnid": "n07718472",
+      "filename": "n07718472_26477.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02051845\\n02051845_10765.JPEG",
+      "wnid": "n02051845",
+      "filename": "n02051845_10765.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04147183\\n04147183_17101.JPEG",
+      "wnid": "n04147183",
+      "filename": "n04147183_17101.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07614500\\n07614500_9603.JPEG",
+      "wnid": "n07614500",
+      "filename": "n07614500_9603.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04118538\\n04118538_7175.JPEG",
+      "wnid": "n04118538",
+      "filename": "n04118538_7175.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04389033\\n04389033_45283.JPEG",
+      "wnid": "n04389033",
+      "filename": "n04389033_45283.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02480855\\n02480855_6222.JPEG",
+      "wnid": "n02480855",
+      "filename": "n02480855_6222.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02939185\\n02939185_18027.JPEG",
+      "wnid": "n02939185",
+      "filename": "n02939185_18027.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02883205\\n02883205_5951.JPEG",
+      "wnid": "n02883205",
+      "filename": "n02883205_5951.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02094433\\n02094433_3339.JPEG",
+      "wnid": "n02094433",
+      "filename": "n02094433_3339.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01484850\\n01484850_4119.JPEG",
+      "wnid": "n01484850",
+      "filename": "n01484850_4119.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02099712\\n02099712_8032.JPEG",
+      "wnid": "n02099712",
+      "filename": "n02099712_8032.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02939185\\n02939185_21328.JPEG",
+      "wnid": "n02939185",
+      "filename": "n02939185_21328.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04591713\\n04591713_1927.JPEG",
+      "wnid": "n04591713",
+      "filename": "n04591713_1927.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02510455\\n02510455_15063.JPEG",
+      "wnid": "n02510455",
+      "filename": "n02510455_15063.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02088238\\n02088238_8033.JPEG",
+      "wnid": "n02088238",
+      "filename": "n02088238_8033.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02112137\\n02112137_1216.JPEG",
+      "wnid": "n02112137",
+      "filename": "n02112137_1216.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02510455\\n02510455_22058.JPEG",
+      "wnid": "n02510455",
+      "filename": "n02510455_22058.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02950826\\n02950826_1024.JPEG",
+      "wnid": "n02950826",
+      "filename": "n02950826_1024.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01514859\\n01514859_12756.JPEG",
+      "wnid": "n01514859",
+      "filename": "n01514859_12756.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07920052\\n07920052_10701.JPEG",
+      "wnid": "n07920052",
+      "filename": "n07920052_10701.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02092339\\n02092339_3484.JPEG",
+      "wnid": "n02092339",
+      "filename": "n02092339_3484.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04254680\\n04254680_9321.JPEG",
+      "wnid": "n04254680",
+      "filename": "n04254680_9321.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07920052\\n07920052_14470.JPEG",
+      "wnid": "n07920052",
+      "filename": "n07920052_14470.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07697313\\n07697313_7488.JPEG",
+      "wnid": "n07697313",
+      "filename": "n07697313_7488.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07697537\\n07697537_27493.JPEG",
+      "wnid": "n07697537",
+      "filename": "n07697537_27493.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02325366\\n02325366_4256.JPEG",
+      "wnid": "n02325366",
+      "filename": "n02325366_4256.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02113624\\n02113624_1578.JPEG",
+      "wnid": "n02113624",
+      "filename": "n02113624_1578.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01644373\\n01644373_9308.JPEG",
+      "wnid": "n01644373",
+      "filename": "n01644373_9308.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02117135\\n02117135_2236.JPEG",
+      "wnid": "n02117135",
+      "filename": "n02117135_2236.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01833805\\n01833805_6695.JPEG",
+      "wnid": "n01833805",
+      "filename": "n01833805_6695.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02071294\\n02071294_43584.JPEG",
+      "wnid": "n02071294",
+      "filename": "n02071294_43584.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03372029\\n03372029_29114.JPEG",
+      "wnid": "n03372029",
+      "filename": "n03372029_29114.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02190166\\n02190166_5710.JPEG",
+      "wnid": "n02190166",
+      "filename": "n02190166_5710.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01484850\\n01484850_20181.JPEG",
+      "wnid": "n01484850",
+      "filename": "n01484850_20181.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02099601\\n02099601_694.JPEG",
+      "wnid": "n02099601",
+      "filename": "n02099601_694.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02226429\\n02226429_4586.JPEG",
+      "wnid": "n02226429",
+      "filename": "n02226429_4586.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02108089\\n02108089_12765.JPEG",
+      "wnid": "n02108089",
+      "filename": "n02108089_12765.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02128757\\n02128757_21047.JPEG",
+      "wnid": "n02128757",
+      "filename": "n02128757_21047.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02128385\\n02128385_18493.JPEG",
+      "wnid": "n02128385",
+      "filename": "n02128385_18493.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01534433\\n01534433_176.JPEG",
+      "wnid": "n01534433",
+      "filename": "n01534433_176.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02480855\\n02480855_20803.JPEG",
+      "wnid": "n02480855",
+      "filename": "n02480855_20803.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01910747\\n01910747_1446.JPEG",
+      "wnid": "n01910747",
+      "filename": "n01910747_1446.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02398521\\n02398521_28811.JPEG",
+      "wnid": "n02398521",
+      "filename": "n02398521_28811.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n10565667\\n10565667_443.JPEG",
+      "wnid": "n10565667",
+      "filename": "n10565667_443.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07718472\\n07718472_13124.JPEG",
+      "wnid": "n07718472",
+      "filename": "n07718472_13124.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02948072\\n02948072_16779.JPEG",
+      "wnid": "n02948072",
+      "filename": "n02948072_16779.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02102318\\n02102318_3719.JPEG",
+      "wnid": "n02102318",
+      "filename": "n02102318_3719.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02481823\\n02481823_17783.JPEG",
+      "wnid": "n02481823",
+      "filename": "n02481823_17783.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02279972\\n02279972_12785.JPEG",
+      "wnid": "n02279972",
+      "filename": "n02279972_12785.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02317335\\n02317335_44976.JPEG",
+      "wnid": "n02317335",
+      "filename": "n02317335_44976.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02113799\\n02113799_1140.JPEG",
+      "wnid": "n02113799",
+      "filename": "n02113799_1140.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01774750\\n01774750_9013.JPEG",
+      "wnid": "n01774750",
+      "filename": "n01774750_9013.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04086273\\n04086273_468.JPEG",
+      "wnid": "n04086273",
+      "filename": "n04086273_468.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02134084\\n02134084_15894.JPEG",
+      "wnid": "n02134084",
+      "filename": "n02134084_15894.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01531178\\n01531178_22191.JPEG",
+      "wnid": "n01531178",
+      "filename": "n01531178_22191.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01694178\\n01694178_7146.JPEG",
+      "wnid": "n01694178",
+      "filename": "n01694178_7146.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02672831\\n02672831_1155.JPEG",
+      "wnid": "n02672831",
+      "filename": "n02672831_1155.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02110958\\n02110958_5731.JPEG",
+      "wnid": "n02110958",
+      "filename": "n02110958_5731.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02268443\\n02268443_44390.JPEG",
+      "wnid": "n02268443",
+      "filename": "n02268443_44390.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02110185\\n02110185_8103.JPEG",
+      "wnid": "n02110185",
+      "filename": "n02110185_8103.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03775071\\n03775071_10256.JPEG",
+      "wnid": "n03775071",
+      "filename": "n03775071_10256.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03424325\\n03424325_23304.JPEG",
+      "wnid": "n03424325",
+      "filename": "n03424325_23304.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03947888\\n03947888_6240.JPEG",
+      "wnid": "n03947888",
+      "filename": "n03947888_6240.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04487394\\n04487394_22283.JPEG",
+      "wnid": "n04487394",
+      "filename": "n04487394_22283.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04147183\\n04147183_21061.JPEG",
+      "wnid": "n04147183",
+      "filename": "n04147183_21061.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02951358\\n02951358_32644.JPEG",
+      "wnid": "n02951358",
+      "filename": "n02951358_32644.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03649909\\n03649909_16202.JPEG",
+      "wnid": "n03649909",
+      "filename": "n03649909_16202.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03124170\\n03124170_7282.JPEG",
+      "wnid": "n03124170",
+      "filename": "n03124170_7282.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02607072\\n02607072_1071.JPEG",
+      "wnid": "n02607072",
+      "filename": "n02607072_1071.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02056570\\n02056570_3186.JPEG",
+      "wnid": "n02056570",
+      "filename": "n02056570_3186.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02948072\\n02948072_2717.JPEG",
+      "wnid": "n02948072",
+      "filename": "n02948072_2717.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02843684\\n02843684_11490.JPEG",
+      "wnid": "n02843684",
+      "filename": "n02843684_11490.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04389033\\n04389033_66069.JPEG",
+      "wnid": "n04389033",
+      "filename": "n04389033_66069.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02113799\\n02113799_1580.JPEG",
+      "wnid": "n02113799",
+      "filename": "n02113799_1580.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02950826\\n02950826_13946.JPEG",
+      "wnid": "n02950826",
+      "filename": "n02950826_13946.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01774750\\n01774750_6225.JPEG",
+      "wnid": "n01774750",
+      "filename": "n01774750_6225.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07714990\\n07714990_5185.JPEG",
+      "wnid": "n07714990",
+      "filename": "n07714990_5185.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02086240\\n02086240_11552.JPEG",
+      "wnid": "n02086240",
+      "filename": "n02086240_11552.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02134084\\n02134084_18945.JPEG",
+      "wnid": "n02134084",
+      "filename": "n02134084_18945.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02129165\\n02129165_3627.JPEG",
+      "wnid": "n02129165",
+      "filename": "n02129165_3627.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02113799\\n02113799_1313.JPEG",
+      "wnid": "n02113799",
+      "filename": "n02113799_1313.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02481823\\n02481823_13845.JPEG",
+      "wnid": "n02481823",
+      "filename": "n02481823_13845.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01644373\\n01644373_4706.JPEG",
+      "wnid": "n01644373",
+      "filename": "n01644373_4706.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01910747\\n01910747_13151.JPEG",
+      "wnid": "n01910747",
+      "filename": "n01910747_13151.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01944390\\n01944390_38577.JPEG",
+      "wnid": "n01944390",
+      "filename": "n01944390_38577.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01498041\\n01498041_1410.JPEG",
+      "wnid": "n01498041",
+      "filename": "n01498041_1410.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01784675\\n01784675_427.JPEG",
+      "wnid": "n01784675",
+      "filename": "n01784675_427.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07880968\\n07880968_3987.JPEG",
+      "wnid": "n07880968",
+      "filename": "n07880968_3987.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02363005\\n02363005_16035.JPEG",
+      "wnid": "n02363005",
+      "filename": "n02363005_16035.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02114367\\n02114367_17527.JPEG",
+      "wnid": "n02114367",
+      "filename": "n02114367_17527.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02129604\\n02129604_14964.JPEG",
+      "wnid": "n02129604",
+      "filename": "n02129604_14964.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03888257\\n03888257_29546.JPEG",
+      "wnid": "n03888257",
+      "filename": "n03888257_29546.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02007558\\n02007558_10055.JPEG",
+      "wnid": "n02007558",
+      "filename": "n02007558_10055.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02236044\\n02236044_8910.JPEG",
+      "wnid": "n02236044",
+      "filename": "n02236044_8910.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02113624\\n02113624_6096.JPEG",
+      "wnid": "n02113624",
+      "filename": "n02113624_6096.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02410509\\n02410509_1890.JPEG",
+      "wnid": "n02410509",
+      "filename": "n02410509_1890.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02749479\\n02749479_2144.JPEG",
+      "wnid": "n02749479",
+      "filename": "n02749479_2144.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07693725\\n07693725_10483.JPEG",
+      "wnid": "n07693725",
+      "filename": "n07693725_10483.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03775071\\n03775071_14570.JPEG",
+      "wnid": "n03775071",
+      "filename": "n03775071_14570.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01855672\\n01855672_12721.JPEG",
+      "wnid": "n01855672",
+      "filename": "n01855672_12721.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01694178\\n01694178_7668.JPEG",
+      "wnid": "n01694178",
+      "filename": "n01694178_7668.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03272010\\n03272010_13575.JPEG",
+      "wnid": "n03272010",
+      "filename": "n03272010_13575.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02802426\\n02802426_23059.JPEG",
+      "wnid": "n02802426",
+      "filename": "n02802426_23059.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01534433\\n01534433_501.JPEG",
+      "wnid": "n01534433",
+      "filename": "n01534433_501.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02445715\\n02445715_14144.JPEG",
+      "wnid": "n02445715",
+      "filename": "n02445715_14144.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02066245\\n02066245_8599.JPEG",
+      "wnid": "n02066245",
+      "filename": "n02066245_8599.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07873807\\n07873807_16257.JPEG",
+      "wnid": "n07873807",
+      "filename": "n07873807_16257.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04310018\\n04310018_19288.JPEG",
+      "wnid": "n04310018",
+      "filename": "n04310018_19288.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01770393\\n01770393_5510.JPEG",
+      "wnid": "n01770393",
+      "filename": "n01770393_5510.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02268443\\n02268443_44984.JPEG",
+      "wnid": "n02268443",
+      "filename": "n02268443_44984.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04086273\\n04086273_2998.JPEG",
+      "wnid": "n04086273",
+      "filename": "n04086273_2998.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02510455\\n02510455_11432.JPEG",
+      "wnid": "n02510455",
+      "filename": "n02510455_11432.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02395406\\n02395406_23973.JPEG",
+      "wnid": "n02395406",
+      "filename": "n02395406_23973.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02510455\\n02510455_7155.JPEG",
+      "wnid": "n02510455",
+      "filename": "n02510455_7155.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02364673\\n02364673_5651.JPEG",
+      "wnid": "n02364673",
+      "filename": "n02364673_5651.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02480495\\n02480495_1348.JPEG",
+      "wnid": "n02480495",
+      "filename": "n02480495_1348.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02391049\\n02391049_3037.JPEG",
+      "wnid": "n02391049",
+      "filename": "n02391049_3037.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07697537\\n07697537_4379.JPEG",
+      "wnid": "n07697537",
+      "filename": "n07697537_4379.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07720875\\n07720875_10791.JPEG",
+      "wnid": "n07720875",
+      "filename": "n07720875_10791.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07695742\\n07695742_10452.JPEG",
+      "wnid": "n07695742",
+      "filename": "n07695742_10452.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n09472597\\n09472597_2618.JPEG",
+      "wnid": "n09472597",
+      "filename": "n09472597_2618.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02108089\\n02108089_9168.JPEG",
+      "wnid": "n02108089",
+      "filename": "n02108089_9168.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02356798\\n02356798_1904.JPEG",
+      "wnid": "n02356798",
+      "filename": "n02356798_1904.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n09835506\\n09835506_19674.JPEG",
+      "wnid": "n09835506",
+      "filename": "n09835506_19674.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01774750\\n01774750_5216.JPEG",
+      "wnid": "n01774750",
+      "filename": "n01774750_5216.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03594945\\n03594945_20466.JPEG",
+      "wnid": "n03594945",
+      "filename": "n03594945_20466.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02113624\\n02113624_8832.JPEG",
+      "wnid": "n02113624",
+      "filename": "n02113624_8832.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07720875\\n07720875_3644.JPEG",
+      "wnid": "n07720875",
+      "filename": "n07720875_3644.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03602883\\n03602883_15534.JPEG",
+      "wnid": "n03602883",
+      "filename": "n03602883_15534.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01820546\\n01820546_4694.JPEG",
+      "wnid": "n01820546",
+      "filename": "n01820546_4694.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01860187\\n01860187_2704.JPEG",
+      "wnid": "n01860187",
+      "filename": "n01860187_2704.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02102318\\n02102318_10445.JPEG",
+      "wnid": "n02102318",
+      "filename": "n02102318_10445.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02423022\\n02423022_9566.JPEG",
+      "wnid": "n02423022",
+      "filename": "n02423022_9566.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02110185\\n02110185_5786.JPEG",
+      "wnid": "n02110185",
+      "filename": "n02110185_5786.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01494475\\n01494475_4012.JPEG",
+      "wnid": "n01494475",
+      "filename": "n01494475_4012.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01494475\\n01494475_3450.JPEG",
+      "wnid": "n01494475",
+      "filename": "n01494475_3450.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02113799\\n02113799_7635.JPEG",
+      "wnid": "n02113799",
+      "filename": "n02113799_7635.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02119022\\n02119022_11094.JPEG",
+      "wnid": "n02119022",
+      "filename": "n02119022_11094.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01644373\\n01644373_10507.JPEG",
+      "wnid": "n01644373",
+      "filename": "n01644373_10507.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02410509\\n02410509_2730.JPEG",
+      "wnid": "n02410509",
+      "filename": "n02410509_2730.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03947888\\n03947888_4487.JPEG",
+      "wnid": "n03947888",
+      "filename": "n03947888_4487.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03272010\\n03272010_11805.JPEG",
+      "wnid": "n03272010",
+      "filename": "n03272010_11805.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02607072\\n02607072_3650.JPEG",
+      "wnid": "n02607072",
+      "filename": "n02607072_3650.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02480495\\n02480495_1127.JPEG",
+      "wnid": "n02480495",
+      "filename": "n02480495_1127.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04325704\\n04325704_12956.JPEG",
+      "wnid": "n04325704",
+      "filename": "n04325704_12956.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02510455\\n02510455_2622.JPEG",
+      "wnid": "n02510455",
+      "filename": "n02510455_2622.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01514859\\n01514859_1548.JPEG",
+      "wnid": "n01514859",
+      "filename": "n01514859_1548.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02206856\\n02206856_2404.JPEG",
+      "wnid": "n02206856",
+      "filename": "n02206856_2404.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04147183\\n04147183_6009.JPEG",
+      "wnid": "n04147183",
+      "filename": "n04147183_6009.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02051845\\n02051845_11036.JPEG",
+      "wnid": "n02051845",
+      "filename": "n02051845_11036.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03602883\\n03602883_9881.JPEG",
+      "wnid": "n03602883",
+      "filename": "n03602883_9881.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02769748\\n02769748_78348.JPEG",
+      "wnid": "n02769748",
+      "filename": "n02769748_78348.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02009912\\n02009912_14295.JPEG",
+      "wnid": "n02009912",
+      "filename": "n02009912_14295.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04310018\\n04310018_13124.JPEG",
+      "wnid": "n04310018",
+      "filename": "n04310018_13124.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03930630\\n03930630_4963.JPEG",
+      "wnid": "n03930630",
+      "filename": "n03930630_4963.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01983481\\n01983481_22231.JPEG",
+      "wnid": "n01983481",
+      "filename": "n01983481_22231.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02510455\\n02510455_4725.JPEG",
+      "wnid": "n02510455",
+      "filename": "n02510455_4725.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03124170\\n03124170_8130.JPEG",
+      "wnid": "n03124170",
+      "filename": "n03124170_8130.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02219486\\n02219486_27738.JPEG",
+      "wnid": "n02219486",
+      "filename": "n02219486_27738.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03494278\\n03494278_47619.JPEG",
+      "wnid": "n03494278",
+      "filename": "n03494278_47619.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02701002\\n02701002_22131.JPEG",
+      "wnid": "n02701002",
+      "filename": "n02701002_22131.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04146614\\n04146614_11345.JPEG",
+      "wnid": "n04146614",
+      "filename": "n04146614_11345.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02129604\\n02129604_14249.JPEG",
+      "wnid": "n02129604",
+      "filename": "n02129604_14249.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07714571\\n07714571_3008.JPEG",
+      "wnid": "n07714571",
+      "filename": "n07714571_3008.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02190166\\n02190166_930.JPEG",
+      "wnid": "n02190166",
+      "filename": "n02190166_930.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04465501\\n04465501_4512.JPEG",
+      "wnid": "n04465501",
+      "filename": "n04465501_4512.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02113624\\n02113624_6229.JPEG",
+      "wnid": "n02113624",
+      "filename": "n02113624_6229.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01833805\\n01833805_8558.JPEG",
+      "wnid": "n01833805",
+      "filename": "n01833805_8558.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07873807\\n07873807_2950.JPEG",
+      "wnid": "n07873807",
+      "filename": "n07873807_2950.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02909870\\n02909870_9641.JPEG",
+      "wnid": "n02909870",
+      "filename": "n02909870_9641.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01748264\\n01748264_5621.JPEG",
+      "wnid": "n01748264",
+      "filename": "n01748264_5621.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02226429\\n02226429_25470.JPEG",
+      "wnid": "n02226429",
+      "filename": "n02226429_25470.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01518878\\n01518878_6758.JPEG",
+      "wnid": "n01518878",
+      "filename": "n01518878_6758.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02134084\\n02134084_3898.JPEG",
+      "wnid": "n02134084",
+      "filename": "n02134084_3898.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02119022\\n02119022_6398.JPEG",
+      "wnid": "n02119022",
+      "filename": "n02119022_6398.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02909870\\n02909870_5613.JPEG",
+      "wnid": "n02909870",
+      "filename": "n02909870_5613.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02486410\\n02486410_338.JPEG",
+      "wnid": "n02486410",
+      "filename": "n02486410_338.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02106030\\n02106030_9109.JPEG",
+      "wnid": "n02106030",
+      "filename": "n02106030_9109.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01770393\\n01770393_4391.JPEG",
+      "wnid": "n01770393",
+      "filename": "n01770393_4391.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03947888\\n03947888_47184.JPEG",
+      "wnid": "n03947888",
+      "filename": "n03947888_47184.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02129165\\n02129165_12540.JPEG",
+      "wnid": "n02129165",
+      "filename": "n02129165_12540.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02094433\\n02094433_1433.JPEG",
+      "wnid": "n02094433",
+      "filename": "n02094433_1433.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04310018\\n04310018_9536.JPEG",
+      "wnid": "n04310018",
+      "filename": "n04310018_9536.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02119022\\n02119022_11450.JPEG",
+      "wnid": "n02119022",
+      "filename": "n02119022_11450.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01614925\\n01614925_8262.JPEG",
+      "wnid": "n01614925",
+      "filename": "n01614925_8262.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02769748\\n02769748_85419.JPEG",
+      "wnid": "n02769748",
+      "filename": "n02769748_85419.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04347754\\n04347754_43272.JPEG",
+      "wnid": "n04347754",
+      "filename": "n04347754_43272.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03602883\\n03602883_18804.JPEG",
+      "wnid": "n03602883",
+      "filename": "n03602883_18804.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02108089\\n02108089_6190.JPEG",
+      "wnid": "n02108089",
+      "filename": "n02108089_6190.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02480495\\n02480495_3793.JPEG",
+      "wnid": "n02480495",
+      "filename": "n02480495_3793.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02051845\\n02051845_4687.JPEG",
+      "wnid": "n02051845",
+      "filename": "n02051845_4687.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01860187\\n01860187_2967.JPEG",
+      "wnid": "n01860187",
+      "filename": "n01860187_2967.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02085620\\n02085620_158.JPEG",
+      "wnid": "n02085620",
+      "filename": "n02085620_158.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02950826\\n02950826_12006.JPEG",
+      "wnid": "n02950826",
+      "filename": "n02950826_12006.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01774750\\n01774750_7684.JPEG",
+      "wnid": "n01774750",
+      "filename": "n01774750_7684.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02398521\\n02398521_477.JPEG",
+      "wnid": "n02398521",
+      "filename": "n02398521_477.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02134084\\n02134084_9920.JPEG",
+      "wnid": "n02134084",
+      "filename": "n02134084_9920.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02165456\\n02165456_20329.JPEG",
+      "wnid": "n02165456",
+      "filename": "n02165456_20329.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02102318\\n02102318_8602.JPEG",
+      "wnid": "n02102318",
+      "filename": "n02102318_8602.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01514859\\n01514859_6760.JPEG",
+      "wnid": "n01514859",
+      "filename": "n01514859_6760.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02814860\\n02814860_4206.JPEG",
+      "wnid": "n02814860",
+      "filename": "n02814860_4206.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02110958\\n02110958_6186.JPEG",
+      "wnid": "n02110958",
+      "filename": "n02110958_6186.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01443537\\n01443537_11582.JPEG",
+      "wnid": "n01443537",
+      "filename": "n01443537_11582.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03481172\\n03481172_49595.JPEG",
+      "wnid": "n03481172",
+      "filename": "n03481172_49595.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02129604\\n02129604_3191.JPEG",
+      "wnid": "n02129604",
+      "filename": "n02129604_3191.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01443537\\n01443537_17255.JPEG",
+      "wnid": "n01443537",
+      "filename": "n01443537_17255.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02356798\\n02356798_2465.JPEG",
+      "wnid": "n02356798",
+      "filename": "n02356798_2465.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03467068\\n03467068_14713.JPEG",
+      "wnid": "n03467068",
+      "filename": "n03467068_14713.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03424325\\n03424325_22752.JPEG",
+      "wnid": "n03424325",
+      "filename": "n03424325_22752.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02106030\\n02106030_11879.JPEG",
+      "wnid": "n02106030",
+      "filename": "n02106030_11879.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01630670\\n01630670_472.JPEG",
+      "wnid": "n01630670",
+      "filename": "n01630670_472.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03775071\\n03775071_4289.JPEG",
+      "wnid": "n03775071",
+      "filename": "n03775071_4289.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02129604\\n02129604_2196.JPEG",
+      "wnid": "n02129604",
+      "filename": "n02129604_2196.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04192698\\n04192698_37361.JPEG",
+      "wnid": "n04192698",
+      "filename": "n04192698_37361.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02701002\\n02701002_3102.JPEG",
+      "wnid": "n02701002",
+      "filename": "n02701002_3102.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07695742\\n07695742_10558.JPEG",
+      "wnid": "n07695742",
+      "filename": "n07695742_10558.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01630670\\n01630670_5432.JPEG",
+      "wnid": "n01630670",
+      "filename": "n01630670_5432.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01614925\\n01614925_7178.JPEG",
+      "wnid": "n01614925",
+      "filename": "n01614925_7178.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04192698\\n04192698_27462.JPEG",
+      "wnid": "n04192698",
+      "filename": "n04192698_27462.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02268443\\n02268443_36667.JPEG",
+      "wnid": "n02268443",
+      "filename": "n02268443_36667.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04118538\\n04118538_20018.JPEG",
+      "wnid": "n04118538",
+      "filename": "n04118538_20018.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04389033\\n04389033_20558.JPEG",
+      "wnid": "n04389033",
+      "filename": "n04389033_20558.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07697313\\n07697313_15706.JPEG",
+      "wnid": "n07697313",
+      "filename": "n07697313_15706.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01694178\\n01694178_1377.JPEG",
+      "wnid": "n01694178",
+      "filename": "n01694178_1377.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07714990\\n07714990_2966.JPEG",
+      "wnid": "n07714990",
+      "filename": "n07714990_2966.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02134084\\n02134084_1009.JPEG",
+      "wnid": "n02134084",
+      "filename": "n02134084_1009.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03710193\\n03710193_3219.JPEG",
+      "wnid": "n03710193",
+      "filename": "n03710193_3219.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n04347754\\n04347754_81893.JPEG",
+      "wnid": "n04347754",
+      "filename": "n04347754_81893.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02814860\\n02814860_34268.JPEG",
+      "wnid": "n02814860",
+      "filename": "n02814860_34268.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n03594945\\n03594945_7260.JPEG",
+      "wnid": "n03594945",
+      "filename": "n03594945_7260.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02950826\\n02950826_12220.JPEG",
+      "wnid": "n02950826",
+      "filename": "n02950826_12220.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02951358\\n02951358_29320.JPEG",
+      "wnid": "n02951358",
+      "filename": "n02951358_29320.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07614500\\n07614500_27388.JPEG",
+      "wnid": "n07614500",
+      "filename": "n07614500_27388.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01632777\\n01632777_21251.JPEG",
+      "wnid": "n01632777",
+      "filename": "n01632777_21251.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07720875\\n07720875_11036.JPEG",
+      "wnid": "n07720875",
+      "filename": "n07720875_11036.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01983481\\n01983481_10971.JPEG",
+      "wnid": "n01983481",
+      "filename": "n01983481_10971.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n07714990\\n07714990_3855.JPEG",
+      "wnid": "n07714990",
+      "filename": "n07714990_3855.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02808440\\n02808440_15813.JPEG",
+      "wnid": "n02808440",
+      "filename": "n02808440_15813.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02980441\\n02980441_9880.JPEG",
+      "wnid": "n02980441",
+      "filename": "n02980441_9880.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n01531178\\n01531178_3953.JPEG",
+      "wnid": "n01531178",
+      "filename": "n01531178_3953.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02113624\\n02113624_382.JPEG",
+      "wnid": "n02113624",
+      "filename": "n02113624_382.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02483362\\n02483362_3057.JPEG",
+      "wnid": "n02483362",
+      "filename": "n02483362_3057.jpg"
+    },
+    {
+      "source_path": "C:\\Users\\alexa\\Data\\train\\n02701002\\n02701002_4364.JPEG",
+      "wnid": "n02701002",
+      "filename": "n02701002_4364.jpg"
+    }
+  ]
+}
